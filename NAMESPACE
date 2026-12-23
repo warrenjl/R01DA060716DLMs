@@ -1,0 +1,3 @@
+useDynLib(R01DA060716DLMs, .registration=TRUE)
+importFrom(Rcpp, evalCpp)
+exportPattern("^[[:alpha:]]+")
